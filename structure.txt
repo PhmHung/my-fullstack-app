@@ -1,0 +1,23 @@
+HQTCSDL_project/
+├── backend/                  # Chứa RESTful API (Node.js + Express + Prisma + TypeScript)
+│   ├── prisma/               # Cấu hình Prisma và Database Schema
+│   ├── src/
+│   │   ├── controllers/      # Hàm xử lý request từ client
+│   │   ├── routes/           # Định nghĩa các endpoint API
+│   │   ├── services/         # Chứa logic nghiệp vụ xử lý DB
+│   │   └── index.ts          # Điểm vào của server
+│   ├── .env                  # Chứa chuỗi kết nối MySQL
+│   ├── package.json
+│   └── tsconfig.json
+│
+└── frontend/                 # Chứa Web Dashboard (React + Vite + TypeScript + TailwindCSS + Shadcn/Antd)
+    ├── src/
+    │   ├── assets/
+    │   ├── components/       # Các component dùng chung (Table, Button, Navbar...)
+    │   ├── pages/            # Các trang chính (Dashboard, Customers, Orders...)
+    │   ├── services/         # Gọi API backend (axios)
+    │   └── App.tsx           # Component gốc
+    ├── index.html
+    ├── package.json
+    ├── tailwind.config.js
+    └── tsconfig.json
